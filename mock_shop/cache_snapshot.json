@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1001",
+    "code": "SIM4G-50",
+    "name": "Gói SIM4G-50",
+    "price": 49000,
+    "description": "Data 4G tốc độ cao",
+    "status": "active",
+    "shop_url": "https://shop.example/packages/1001"
+  }
+]
